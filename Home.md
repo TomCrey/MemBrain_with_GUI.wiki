@@ -4,7 +4,7 @@ MemBrain is a Python program developed by TeamTomo, an open and collaborative pl
 
 ## 1. Installing MemBrain
 To install MemBrain, Miniconda (https://docs.anaconda.com/miniconda/miniconda-install/) must first be installed, to enable the creation of the specific Conda environment. Once Miniconda has been installed, follow the installation instructions below in your terminal. First, clone the GitHub repository using the following commands: 
-`git clone https://github.com/teamtomo/membrain-seg.git`
+`git clone https://github.com/TomCrey/MemBrain_with_GUI.git`
 `conda create --name MemBrain python=3.9`
 `conda activate MemBrain`
 `cd membrain-seg`
